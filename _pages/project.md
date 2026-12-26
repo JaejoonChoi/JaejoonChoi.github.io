@@ -10,16 +10,16 @@ redirect_from:
 {% include base_path %}
 
 
-**Projects**
+**Projects & Grants**
 ----
 
-**Project 4.** 노이즈에 강건하고 설명 가능한 실시간 제조 디지털 트윈
+**Grant 2.** 노이즈에 강건하고 설명 가능한 실시간 제조 디지털 트윈
 - `With:` National Research Foundation of Korea (NRF) / 2025 - 2027
 - `Period of affiliation:` Kyung Hee University
 
 <br/>
 
-**Project 3.** 비선형 동역학 시스템의 자가 진화형 디지털트윈 응용 연구실
+**Grant 1.** 비선형 동역학 시스템의 자가 진화형 디지털트윈 응용 연구실
 - `With:` National Research Foundation of Korea (NRF) / 2025 - 2026
 - `Period of affiliation:` Kyung Hee University
 
