@@ -13,6 +13,18 @@ redirect_from:
 **Projects**
 ----
 
+**Project 4.** 노이즈에 강건하고 설명 가능한 실시간 제조 디지털 트윈
+- `With:` National Research Foundation of Korea (NRF) / 2025 - 2027
+- `Period of affiliation:` Kyung Hee University
+
+<br/>
+
+**Project 3.** 비선형 동역학 시스템의 자가 진화형 디지털트윈 응용 연구실
+- `With:` National Research Foundation of Korea (NRF) / 2025 - 2026
+- `Period of affiliation:` Kyung Hee University
+
+<br/>
+
 **Project 2.** 부직포를 이용한 다양한 용도의 매트, 카펫 및 벽지 등에 적용하기 위한 바인더 및 부직포 첨가제 개발
 - `With:` Bokwang Industry Co., Ltd. / 2024.09 - 2024.10
 - `Period of affiliation:` Kumoh National Institute of Technology
