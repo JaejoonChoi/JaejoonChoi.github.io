@@ -1,6 +1,6 @@
 ---
 layout: archive
-title: "Project Lists & Experiences"
+title: "Project & Grants Lists"
 permalink: /project/
 author_profile: true
 redirect_from:
